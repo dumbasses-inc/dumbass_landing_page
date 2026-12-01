@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ef9f27">
+  <meta name="description" content="dumbass is an open-source coding agent for your terminal. Explore code, make changes, and run commands with your own model provider.">
+  <meta property="og:title" content="dumbass — ships anyway">
+  <meta property="og:description" content="A coding agent for your terminal. Your code, your model, one less context switch.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="public/brand/png/banner-1280x320.png">
+  <title>dumbass — ships anyway</title>
+  <link rel="icon" href="public/brand/favicon.ico">
+  <link rel="stylesheet" href="public/landing.css">
+  <script src="public/landing.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navigation wrap">
+    <a class="wordmark" href="#" aria-label="dumbass home"><img src="public/brand/mark.svg" width="38" height="38" alt="">dumbass<span>_</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="https://github.com/shehab299/Rusty">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="nav-install" href="#install">Get dumbass</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="intro">A coding agent for your terminal.</p>
+        <h1 id="hero-title">ships<br>anyway<span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="hero-description">Less tab-hopping. More getting it done.<br>Read code, make changes, and run commands.<br>Right where you already work.</p>
+        <a class="button button-dark" href="#install">Put it in your terminal <span aria-hidden="true">↙</span></a>
+        <p class="small-note">Open source. Written in Rust. Questionable name.</p>
+      </div>
+      <div class="hero-art">
+        <img class="cap" src="public/brand/mark.svg" width="520" height="520" alt="The dumbass dunce cap, with a terminal prompt on its amber cone">
+        <span class="art-caption">not a genius.<br>still useful.</span>
+      </div>
+      <div class="hero-bottom"><span>Your project. Your model. Your terminal.</span><a href="#how-it-works">Meet your new accomplice <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="workbench" id="how-it-works" aria-labelledby="workbench-title">
+      <div class="wrap workbench-grid">
+        <div class="section-copy">
+          <h2 id="workbench-title">A little help.<br>Not a whole<br>new workflow.</h2>
+          <p>Open it in your project. Tell it what needs doing. Keep the conversation going, or get one answer and get out.</p>
+          <div class="mode-picker" role="group" aria-label="Choose a command example">
+            <button class="mode active" type="button" data-mode="interactive" aria-pressed="true"><span>Have a conversation</span><span aria-hidden="true">↗</span></button>
+            <button class="mode" type="button" data-mode="headless" aria-pressed="false"><span>Ask. Answer. Exit.</span><span aria-hidden="true">↗</span></button>
+            <button class="mode" type="button" data-mode="json" aria-pressed="false"><span>Make it scriptable</span><span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div class="terminal" aria-label="Illustrative terminal example">
+          <div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>~/your-next-thing</span><span class="demo-label">example</span></div>
+          <div class="terminal-content" id="terminal-content" aria-live="polite" aria-atomic="true">
+            <p class="command"><span class="prompt">❯</span> <code>dumbass</code></p>
+            <div class="terminal-brand">dumbass<span>_</span><small>ships anyway</small></div>
+            <p class="terminal-muted">What are we building?</p>
+            <p class="user-prompt"><span>❯</span> Explain how this project is organized</p>
+            <p class="terminal-action">↳ reading project files</p>
+            <p class="terminal-answer">Let's start with the entry point, then follow<br class="desktop-break"> the modules that do the actual work.</p>
+            <div class="terminal-status"><span>ready when you are</span><span>esc to cancel</span></div>
+          </div>
+          <div class="terminal-foot">Real commands. Illustrative conversation. No magic tricks.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities wrap" aria-label="What dumbass can do">
+      <div class="capability"><span class="feature-symbol" aria-hidden="true">&gt;_</span><h3>Works in the repo.</h3><p>Read and edit files, create new ones, and run shell commands. Go from “where is that?” to “there it is.”</p></div>
+      <div class="capability"><span class="feature-symbol" aria-hidden="true">/connect</span><h3>Bring your own brain.</h3><p>Connect OpenAI, Anthropic, or OpenRouter. Choose your model. Your provider, not another subscription.</p></div>
+      <div class="capability"><span class="feature-symbol" aria-hidden="true">↳ resume</span><h3>Pick it back up.</h3><p>Sessions are saved locally. Come back to a conversation without explaining your whole project again.</p></div>
+    </section>
+
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div class="wrap install-grid">
+        <div><img src="public/brand/mark-mono-black.svg" class="install-cap" width="72" height="72" alt=""><h2 id="install-title">Enough scrolling.<br>Go build something.</h2><p>Linux or macOS. x86_64 or ARM64.<br>A terminal and a model provider are all you need.</p></div>
+        <div class="install-instructions">
+          <div class="install-command"><code id="install-command">curl -fsSL https://raw.githubusercontent.com/shehab299/Rusty/main/scripts/install.sh | sh</code><button type="button" id="copy-install" aria-label="Copy installation command">Copy</button></div>
+          <p id="copy-status" class="copy-status" role="status"></p>
+          <ol class="setup-steps"><li><span>Start it</span><code>dumbass</code></li><li><span>Connect your provider</span><code>/connect</code></li><li><span>Pick a model</span><code>/models</code></li></ol>
+          <p class="install-alternative">Prefer to build from source? <a href="https://github.com/shehab299/Rusty#install">Grab the Rust instructions.</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="wordmark" href="#">dumbass<span>_</span></a><p>Serious about the work. Not the name.</p><div><a href="https://github.com/shehab299/Rusty">Source code</a><a href="LICENSE">Apache-2.0</a></div></footer>
+</body>
+</html>
